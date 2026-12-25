@@ -1,0 +1,124 @@
+{
+  "projects": [
+    {
+      "name": "mcp-conformance",
+      "repo": "shaoyanji/mcp-conformance",
+      "description": "MCP endpoint conformance suite",
+      "pages_url": "https://shaoyanji.github.io/mcp-conformance/",
+      "banner": "",
+      "tags": [
+        "go",
+        "bagua",
+        "fleet"
+      ]
+    },
+    {
+      "name": "fleet-audit",
+      "repo": "shaoyanji/fleet-audit",
+      "description": "Audit fleet agent turns and claims",
+      "pages_url": "https://shaoyanji.github.io/fleet-audit/",
+      "banner": "",
+      "tags": [
+        "go",
+        "bagua",
+        "fleet"
+      ]
+    },
+    {
+      "name": "kiro-meter",
+      "repo": "shaoyanji/kiro-meter",
+      "description": "Kiro MCP job meter and budget",
+      "pages_url": "https://shaoyanji.github.io/kiro-meter/",
+      "banner": "",
+      "tags": [
+        "go",
+        "bagua",
+        "fleet"
+      ]
+    },
+    {
+      "name": "bagua-grep",
+      "repo": "shaoyanji/bagua-grep",
+      "description": "Bagua-greppable search and guard validator",
+      "pages_url": "https://shaoyanji.github.io/bagua-grep/",
+      "banner": "assets/banner.png",
+      "tags": [
+        "go",
+        "bagua",
+        "fleet"
+      ]
+    },
+    {
+      "name": "xs-bagua",
+      "repo": "shaoyanji/xs-bagua",
+      "description": "xs cross.stream client + Bagua envelope + MCP",
+      "pages_url": "https://shaoyanji.github.io/xs-bagua/",
+      "banner": "assets/banner.png",
+      "tags": [
+        "go",
+        "bagua",
+        "fleet"
+      ]
+    },
+    {
+      "name": "fsvm-kernel",
+      "repo": "shaoyanji/fsvm-kernel",
+      "description": "FSVM bounded-state stream kernel",
+      "pages_url": "https://shaoyanji.github.io/fsvm-kernel/",
+      "banner": "assets/banner.png",
+      "tags": [
+        "go",
+        "bagua",
+        "fleet"
+      ]
+    },
+    {
+      "name": "codespace-mcp",
+      "repo": "shaoyanji/codespace-mcp",
+      "description": "GitHub Codespaces MCP endpoint",
+      "pages_url": "https://shaoyanji.github.io/codespace-mcp/",
+      "banner": "assets/banner.png",
+      "tags": [
+        "go",
+        "bagua",
+        "fleet"
+      ]
+    },
+    {
+      "name": "kiro-orchestrator",
+      "repo": "shaoyanji/kiro-orchestrator",
+      "description": "Kiro spec queue and verifier",
+      "pages_url": "https://shaoyanji.github.io/kiro-orchestrator/",
+      "banner": "assets/banner.png",
+      "tags": [
+        "go",
+        "bagua",
+        "fleet"
+      ]
+    },
+    {
+      "name": "xs-claims",
+      "repo": "shaoyanji/xs-claims",
+      "description": "Claim and handoff ledger over xs",
+      "pages_url": "https://shaoyanji.github.io/xs-claims/",
+      "banner": "",
+      "tags": [
+        "go",
+        "bagua",
+        "fleet"
+      ]
+    },
+    {
+      "name": "fleet-pages",
+      "repo": "shaoyanji/fleet-pages",
+      "description": "Project portal and readiness checker",
+      "pages_url": "https://shaoyanji.github.io/fleet-pages/",
+      "banner": "",
+      "tags": [
+        "go",
+        "bagua",
+        "fleet"
+      ]
+    }
+  ]
+}
