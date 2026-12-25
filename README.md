@@ -14,8 +14,25 @@ Portal generator and readiness checker for the fleet's project repos and Pages d
 ## Quick start
 
 ```bash
-go test ./...
+go build -o fleet-pages .
+./fleet-pages check --registry projects.json [--local-root DIR] [--json]
+./fleet-pages build --registry projects.json --out site/ [--local-root DIR]
+./fleet-pages explain
 ```
+
+`--local-root DIR` points at a directory holding `<name>/` checkouts. Projects
+without a checkout are `unchecked` (kan); the tool makes no network requests.
+`build` writes `site/index.html` (inline CSS, no external requests) and
+`site/projects.json` (the check report), and copies present banners to
+`site/assets/<name>/`. Exit codes: 0 no required item missing, 1 a checked
+project is missing a required item, 2 usage or registry error.
+
+Required items: `README.md`, non-empty `docs/`, `site/index.html`,
+`.github/workflows/ci.yml`, `.github/workflows/pages.yml`, `LICENSE`, `SPEC.md`.
+The registry banner is advisory. Status maps to tags: ready is li, missing is
+xun, unchecked is kan; the summary uses the fan-in winner.
+
+Run the tests with `go vet ./... && go test ./... -count=1`.
 
 See [`docs/`](docs/) for endpoints and architecture, [`SPEC.md`](SPEC.md) for the
 reviewed build spec, and the [live demo](https://shaoyanji.github.io/fleet-pages/).

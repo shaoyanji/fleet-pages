@@ -3,58 +3,167 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>fleet-pages — One static index of every fleet project: docs, demo, banner, readiness.</title>
+<title>fleet-pages</title>
 <style>
-:root { color-scheme: dark; --bg:#0d1117; --fg:#e6edf3; --dim:#8b949e; --card:#161b22; --line:#30363d; --ok:#3fb950; --bad:#f85149; --warn:#d29922; --accent:#58a6ff; }
-* { box-sizing: border-box; }
-body { margin:0; font: 15px/1.55 ui-monospace, SFMono-Regular, Menlo, monospace; background:var(--bg); color:var(--fg); }
-header { padding: 2.2rem 1.2rem 1.4rem; border-bottom:1px solid var(--line); max-width: 980px; margin:auto; }
-h1 { margin:.2rem 0 .4rem; font-size: 1.8rem; }
-h2 { margin: 1.4rem 0 .5rem; font-size: 1.1rem; color:var(--accent); }
-main { max-width: 980px; margin: auto; padding: 1.2rem; }
-p.tag { color: var(--dim); margin:.2rem 0 1rem; }
-pre { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:1rem; overflow:auto; }
-code { color:#79c0ff; }
-table { border-collapse: collapse; width:100%; margin:.6rem 0; }
-th,td { border:1px solid var(--line); padding:.45rem .6rem; text-align:left; }
-th { background:var(--card); }
-.pass { color: var(--ok); } .fail { color: var(--bad); }
-.cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:.8rem; margin:.8rem 0; }
-.card { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:.9rem; }
-.card b { font-size:1.3rem; display:block; }
-.badge { display:inline-block; border:1px solid var(--line); border-radius:999px; padding:.1rem .6rem; margin:.1rem; background:var(--card); }
-textarea,input { width:100%; background:var(--card); color:var(--fg); border:1px solid var(--line); border-radius:6px; padding:.6rem; font:inherit; }
-button { margin:.5rem 0; background:var(--accent); color:#0d1117; border:0; border-radius:6px; padding:.45rem .9rem; font:inherit; font-weight:600; cursor:pointer; }
-a { color: var(--accent); }
-footer { max-width:980px; margin:auto; padding:1.2rem; color:var(--dim); border-top:1px solid var(--line); }
+:root{color-scheme:dark;--bg:#0d1117;--fg:#e6edf3;--dim:#8b949e;--card:#161b22;--line:#30363d;--ok:#3fb950;--bad:#f85149;--warn:#d29922;--accent:#58a6ff}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--bg);color:var(--fg)}
+header,main,footer{max-width:1040px;margin:auto;padding:1.2rem}
+header{border-bottom:1px solid var(--line)}
+h1{margin:.2rem 0}
+.dim{color:var(--dim)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.card img{display:block;width:100%;max-height:150px;object-fit:cover}
+.card .body{padding:.9rem}
+.card h2{margin:0 0 .3rem;font-size:1.1rem}
+.badge{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.05rem .6rem;margin:.1rem}
+.li{color:var(--ok);border-color:var(--ok)}.xun{color:var(--bad);border-color:var(--bad)}.kan{color:var(--warn);border-color:var(--warn)}
+.tag{color:var(--dim);font-size:.85rem}
+a{color:var(--accent)}
+footer{color:var(--dim);border-top:1px solid var(--line)}
 </style>
 </head>
 <body>
 <header>
-
 <h1>fleet-pages</h1>
-<p class="tag">One static index of every fleet project: docs, demo, banner, readiness.</p>
-<p>Portal generator and readiness checker for the fleet's project repos and Pages demos</p>
-<p><a href="https://github.com/shaoyanji/fleet-pages">GitHub</a> ·
-<a href="https://github.com/shaoyanji/fleet-pages/blob/main/docs/">docs/</a> ·
-<a href="https://github.com/shaoyanji/fleet-pages/blob/main/SPEC.md">SPEC.md</a> ·
-<a href="https://shaoyanji.github.io/fleet-pages/">Pages</a></p>
-<p><span class="badge">☰ synthesize</span><span class="badge">☱ validate</span><span class="badge">☲ ground</span><span class="badge">☳ act</span><span class="badge">☴ tension</span><span class="badge">☵ uncertainty</span><span class="badge">☶ halt</span><span class="badge">☷ eof</span></p>
+<p class="dim">10 projects: 0 ready, 0 missing required items, 10 unchecked.</p>
+<p><span class="badge kan">☵ kan</span> <span class="tag">[bagua:kan:010:2:ontology-only:uncertainty]</span></p>
 </header>
 <main>
-<h2>Portal preview</h2>
 <div class="cards">
-<div class="card"><b>bagua-grep</b><p>Grep the trigrams. ☲ ready</p></div>
-<div class="card"><b>xs-bagua</b><p>Unify xs with Bagua. ☲ ready</p></div>
-<div class="card"><b>fsvm-kernel</b><p>FSVM stream kernel. ☲ ready</p></div>
-<div class="card"><b>codespace-mcp</b><p>Codespaces MCP endpoint. ☲ ready</p></div>
+<article class="card" id="mcp-conformance">
+
+<div class="body">
+<h2>mcp-conformance</h2>
+<p>MCP endpoint conformance suite</p>
+<p><span class="badge kan">☵ kan: unchecked</span></p>
+
+
+<p><span class="badge">go</span><span class="badge">bagua</span><span class="badge">fleet</span></p>
+<p><a href="https://github.com/shaoyanji/mcp-conformance">repo</a> · <a href="https://github.com/shaoyanji/mcp-conformance/tree/main/docs">docs</a> · <a href="https://shaoyanji.github.io/mcp-conformance/">demo</a></p>
+<p class="tag">[bagua:kan:010:2:ontology-only:uncertainty]</p>
 </div>
-<h2>Bagua tags are greppable</h2>
-<pre>[bagua:li:101:5:evidenced-policy:ground]     # grounded: output, diff, sha or file:line
-[bagua:xun:011:3:typed-claim:tension]        # named blocker or conflict
-[bagua:kan:010:2:ontology-only:uncertainty]  # explicit gap; blocks act/synthesize
-[bagua:gen:001:1:epistemic-only:halt]        # stop; re-anchor to user intent</pre>
+</article>
+<article class="card" id="fleet-audit">
+
+<div class="body">
+<h2>fleet-audit</h2>
+<p>Audit fleet agent turns and claims</p>
+<p><span class="badge kan">☵ kan: unchecked</span></p>
+
+
+<p><span class="badge">go</span><span class="badge">bagua</span><span class="badge">fleet</span></p>
+<p><a href="https://github.com/shaoyanji/fleet-audit">repo</a> · <a href="https://github.com/shaoyanji/fleet-audit/tree/main/docs">docs</a> · <a href="https://shaoyanji.github.io/fleet-audit/">demo</a></p>
+<p class="tag">[bagua:kan:010:2:ontology-only:uncertainty]</p>
+</div>
+</article>
+<article class="card" id="kiro-meter">
+
+<div class="body">
+<h2>kiro-meter</h2>
+<p>Kiro MCP job meter and budget</p>
+<p><span class="badge kan">☵ kan: unchecked</span></p>
+
+
+<p><span class="badge">go</span><span class="badge">bagua</span><span class="badge">fleet</span></p>
+<p><a href="https://github.com/shaoyanji/kiro-meter">repo</a> · <a href="https://github.com/shaoyanji/kiro-meter/tree/main/docs">docs</a> · <a href="https://shaoyanji.github.io/kiro-meter/">demo</a></p>
+<p class="tag">[bagua:kan:010:2:ontology-only:uncertainty]</p>
+</div>
+</article>
+<article class="card" id="bagua-grep">
+
+<div class="body">
+<h2>bagua-grep</h2>
+<p>Bagua-greppable search and guard validator</p>
+<p><span class="badge kan">☵ kan: unchecked</span></p>
+
+
+<p><span class="badge">go</span><span class="badge">bagua</span><span class="badge">fleet</span></p>
+<p><a href="https://github.com/shaoyanji/bagua-grep">repo</a> · <a href="https://github.com/shaoyanji/bagua-grep/tree/main/docs">docs</a> · <a href="https://shaoyanji.github.io/bagua-grep/">demo</a></p>
+<p class="tag">[bagua:kan:010:2:ontology-only:uncertainty]</p>
+</div>
+</article>
+<article class="card" id="xs-bagua">
+
+<div class="body">
+<h2>xs-bagua</h2>
+<p>xs cross.stream client &#43; Bagua envelope &#43; MCP</p>
+<p><span class="badge kan">☵ kan: unchecked</span></p>
+
+
+<p><span class="badge">go</span><span class="badge">bagua</span><span class="badge">fleet</span></p>
+<p><a href="https://github.com/shaoyanji/xs-bagua">repo</a> · <a href="https://github.com/shaoyanji/xs-bagua/tree/main/docs">docs</a> · <a href="https://shaoyanji.github.io/xs-bagua/">demo</a></p>
+<p class="tag">[bagua:kan:010:2:ontology-only:uncertainty]</p>
+</div>
+</article>
+<article class="card" id="fsvm-kernel">
+
+<div class="body">
+<h2>fsvm-kernel</h2>
+<p>FSVM bounded-state stream kernel</p>
+<p><span class="badge kan">☵ kan: unchecked</span></p>
+
+
+<p><span class="badge">go</span><span class="badge">bagua</span><span class="badge">fleet</span></p>
+<p><a href="https://github.com/shaoyanji/fsvm-kernel">repo</a> · <a href="https://github.com/shaoyanji/fsvm-kernel/tree/main/docs">docs</a> · <a href="https://shaoyanji.github.io/fsvm-kernel/">demo</a></p>
+<p class="tag">[bagua:kan:010:2:ontology-only:uncertainty]</p>
+</div>
+</article>
+<article class="card" id="codespace-mcp">
+
+<div class="body">
+<h2>codespace-mcp</h2>
+<p>GitHub Codespaces MCP endpoint</p>
+<p><span class="badge kan">☵ kan: unchecked</span></p>
+
+
+<p><span class="badge">go</span><span class="badge">bagua</span><span class="badge">fleet</span></p>
+<p><a href="https://github.com/shaoyanji/codespace-mcp">repo</a> · <a href="https://github.com/shaoyanji/codespace-mcp/tree/main/docs">docs</a> · <a href="https://shaoyanji.github.io/codespace-mcp/">demo</a></p>
+<p class="tag">[bagua:kan:010:2:ontology-only:uncertainty]</p>
+</div>
+</article>
+<article class="card" id="kiro-orchestrator">
+
+<div class="body">
+<h2>kiro-orchestrator</h2>
+<p>Kiro spec queue and verifier</p>
+<p><span class="badge kan">☵ kan: unchecked</span></p>
+
+
+<p><span class="badge">go</span><span class="badge">bagua</span><span class="badge">fleet</span></p>
+<p><a href="https://github.com/shaoyanji/kiro-orchestrator">repo</a> · <a href="https://github.com/shaoyanji/kiro-orchestrator/tree/main/docs">docs</a> · <a href="https://shaoyanji.github.io/kiro-orchestrator/">demo</a></p>
+<p class="tag">[bagua:kan:010:2:ontology-only:uncertainty]</p>
+</div>
+</article>
+<article class="card" id="xs-claims">
+
+<div class="body">
+<h2>xs-claims</h2>
+<p>Claim and handoff ledger over xs</p>
+<p><span class="badge kan">☵ kan: unchecked</span></p>
+
+
+<p><span class="badge">go</span><span class="badge">bagua</span><span class="badge">fleet</span></p>
+<p><a href="https://github.com/shaoyanji/xs-claims">repo</a> · <a href="https://github.com/shaoyanji/xs-claims/tree/main/docs">docs</a> · <a href="https://shaoyanji.github.io/xs-claims/">demo</a></p>
+<p class="tag">[bagua:kan:010:2:ontology-only:uncertainty]</p>
+</div>
+</article>
+<article class="card" id="fleet-pages">
+
+<div class="body">
+<h2>fleet-pages</h2>
+<p>Project portal and readiness checker</p>
+<p><span class="badge kan">☵ kan: unchecked</span></p>
+
+
+<p><span class="badge">go</span><span class="badge">bagua</span><span class="badge">fleet</span></p>
+<p><a href="https://github.com/shaoyanji/fleet-pages">repo</a> · <a href="https://github.com/shaoyanji/fleet-pages/tree/main/docs">docs</a> · <a href="https://shaoyanji.github.io/fleet-pages/">demo</a></p>
+<p class="tag">[bagua:kan:010:2:ontology-only:uncertainty]</p>
+</div>
+</article>
+</div>
 </main>
-<footer>shaoyanji/fleet-pages · MIT · built with Kiro on the fleet MCP gateway · 🛠</footer>
+<footer>Generated offline by fleet-pages. No external requests.</footer>
 </body>
 </html>
